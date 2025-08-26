@@ -18,17 +18,6 @@ Este projeto é uma API simples construída com **Node.js** e **Fastify**, que d
 - [Fastify](https://fastify.dev/)  
 - [@fastify/cors](https://github.com/fastify/fastify-cors)  
 
----
-
-## 📂 Estrutura do Projeto
-
-├── src
-│ ├── index.ts (ou server.ts)
-│
-├── package.json
-├── tsconfig.json
-├── README.md
-
 ## ⚙️ Instalação e Execução
 
 1. Clone o repositório:
